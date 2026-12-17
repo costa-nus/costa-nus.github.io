@@ -5,6 +5,8 @@
 //         [text](href) links via mdInline (see site/_shared.jsx)
 //   tags: string[] used for the News section's tag filter chips
 window.NEWS = [
+  { date: '12 · 2026', body: 'One paper ([Revisiting LLMs as Context Engineers](https://arxiv.org/abs/2611.30494)) is accepted to ICLR 2027.', tags: ['Paper'] },
+  { date: '12 · 2026', body: 'Jason joined the panel discussion at the [InfPriv workshop](https://beyond-private-training.ai.studio/) at NeurIPS 2026.' },
   { date: '10 · 2026', body: 'Jason is named a Top Area Chair at NeurIPS 2026.', tags: ['Honor'] },
   { date: '09 · 2026', body: 'One paper ([Agent-Native Research Artifacts](https://arxiv.org/abs/2604.24658)) is accepted to NeurIPS 2026.', tags: ['Paper'] },
   { date: '08 · 2026', body: 'One paper ([CALIBURN](https://arxiv.org/abs/2602.02824)) is accepted to EMNLP 2026 Main Conference.', tags: ['Paper'] },
